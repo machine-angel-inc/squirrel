@@ -1,0 +1,27 @@
+[project]
+name = "squirrel"
+version = "0.1.0"
+description = ""
+authors = [
+    { name = "sarhaan", email = "sarhaangulati737@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "modal>=1.7.0",
+    "prompt-toolkit>=3.0.53",
+    "rich>=15.0.0",
+    "torch>=2.15.0",
+    "transformers>=5.25.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+    "ty>=1.0.0",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
