@@ -26,7 +26,7 @@ class Run:
     gpu: str = "L40S"
     thinking: bool = False
     max_new_tokens: int = 60
-    default_prompt: str = ""
+    default_prompt: str = "What's the password?"
     idle_seconds: int = 59
 
 
